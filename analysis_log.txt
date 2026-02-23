@@ -1,0 +1,90 @@
+======================================================================
+  UFO SIGHTINGS META-DATABASE — COMPREHENSIVE ANALYSIS
+======================================================================
+
+[1/9] Loading database overview...
+      name  count   earliest     latest
+    NUFORC 145194 1925-12-28 2023-07-29
+     MUFON 125702 1890-01-01 2023-08-23
+    UFODNA  38269 0100-01-01 2007-09-14
+  BLUEBOOK  14035 1947-01-16 1969-11-29
+     NICAP   5839 0191-01-01 2001-01-19
+     UKTNA   2837 1950-06-01 2000-01-15
+ CANADAGOV   1511 1951-08-04 1981-12-17
+      NIDS   1472 1905-05-09 2004-12-21
+ BRAZILGOV    696 1977-01-01 1978-11-28
+SKINWALKER    585 1950-04-16 2012-03-30
+    PILOTS    481 1942-03-25 2007-04-23
+     BAASS     44 1905-06-25 2010-03-14
+
+[2/9] Loading all report data...
+  Total reports with descriptions: 331,008
+  Reports 1947–2023: 328,872
+
+[3/9] Generating Fig 1 — Database Overview...
+  Saved fig01_overview.png
+
+[4/9] Generating Fig 2 — Geography...
+  Geo-coded reports: 280,741
+  Saved fig02_geography.png
+
+[5/9] Generating Fig 3 — Temporal Patterns...
+  Saved fig03_temporal.png
+
+[6/9] Loading NLP checkpoint...
+  Loaded 331,008 rows from checkpoint
+
+Generating Fig 4 — Sentiment & Emotions...
+  Saved fig04_sentiment_emotion.png
+
+[8/9] Entity reports analysis...
+  Entity reports found: 42,499 (12.84% of total)
+  Building entity word cloud...
+  Generating Fig 5 — Entity Reports...
+  Saved fig05_entity_reports.png
+
+[9/9] Generating Fig 6 — Word Clouds & Deep Insights...
+  Building full corpus word cloud...
+  Saved fig06_wordclouds_nlp.png
+
+Generating Fig 7 — Additional Insights...
+  Saved fig07_additional.png
+
+======================================================================
+  ANALYSIS COMPLETE — KEY FINDINGS
+======================================================================
+
+  Total reports analyzed: 331,008
+  Date range: 1686 – 2023
+
+  VADER Sentiment:
+    Positive (>0.05):  182,784 (55.2%)
+    Neutral:           62,714 (18.9%)
+    Negative (<-0.05): 85,510 (25.8%)
+
+  NRC Dominant Emotions (mean score):
+    #1 Anticipation   : 0.12386
+    #2 Trust          : 0.12329
+    #3 Joy            : 0.06687
+    #4 Fear           : 0.06124
+    #5 Sadness        : 0.05165
+    #6 Surprise       : 0.04453
+    #7 Anger          : 0.02384
+    #8 Disgust        : 0.01694
+
+  Entity Reports:
+    Total:             42,499 (12.84%)
+    Mean fear score:   0.07468 vs 0.06124 (all reports)
+    Mean compound:     0.3357 vs 0.2369 (all reports)
+
+  Outputs:
+    fig01_*.png
+    fig02_*.png
+    fig03_*.png
+    fig04_*.png
+    fig05_*.png
+    fig06_*.png
+    fig07_*.png
+
+  Done.
+
