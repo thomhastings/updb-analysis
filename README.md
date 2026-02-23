@@ -164,3 +164,19 @@ Reports with attachments were essentially non-existent before 1995 and rare thro
 ---
 
 *Analysis performed February 2026 · PostgreSQL 16 · Python 3.12 · VADER · NRCLex 3.0 · pandas · matplotlib · seaborn · wordcloud*
+
+
+Model:  
+`Claude Code v2.1.50`  
+`Sonnet 4.6 · Claude Pro`
+
+Prompt:  
+```
+Analyze the compressed PostgreSQL database in this folder.  
+Break down the sources of the data. Do some basic analysis of this meta-database for geography and time distribution.  
+Then, use Natural Language Processing (NRC Lexicon) and sentiment analysis (VADER) to generate insights about what emotions people feel when they see a UFO.  
+Do not sample down any datasets and be sure to analyze the entire databases.  
+Generate some graphs and diagrams to illustrate the resulting data.  
+Look at the subset of reports that concern entities and analyze those.  
+Do any other analysis that seems interesting.
+```
