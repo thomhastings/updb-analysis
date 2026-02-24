@@ -173,8 +173,10 @@ Model:
 Prompt:  
 ```
 Analyze the compressed PostgreSQL database in this folder.  
-Break down the sources of the data. Do some basic analysis of this meta-database for geography and time distribution.  
-Then, use Natural Language Processing (NRC Lexicon) and sentiment analysis (VADER) to generate insights about what emotions people feel when they see a UFO.  
+Break down the sources of the data.
+Do some basic analysis of this meta-database for geography and time distribution.  
+Then, use Natural Language Processing (NRC Lexicon) and sentiment analysis (VADER)
+to generate insights about what emotions people feel when they see a UFO.  
 Do not sample down any datasets and be sure to analyze the entire databases.  
 Generate some graphs and diagrams to illustrate the resulting data.  
 Look at the subset of reports that concern entities and analyze those.  
